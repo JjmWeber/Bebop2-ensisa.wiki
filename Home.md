@@ -36,3 +36,10 @@ Création du PowerPoint
 - Rajouter l'extension des photos panoramiques dans le PowerPoint
 
 Mise à jour du PowerPoint
+
+# 14/10/2016 Réunion n°5
+
+- Première étape : Parvenir à se connecter au drone via l'application Android
+
+Projet Android créé
+Màj sur GitHub
