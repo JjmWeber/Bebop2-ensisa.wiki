@@ -41,5 +41,4 @@ Mise à jour du PowerPoint
 
 - Première étape : Parvenir à se connecter au drone via l'application Android
 
-Projet Android créé
-Màj sur GitHub
+Projet Android créé, màj sur GitHub
