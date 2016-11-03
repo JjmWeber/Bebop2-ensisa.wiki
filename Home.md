@@ -47,3 +47,5 @@ Projet Android créé, màj sur GitHub
 
 - Passer par la télécommande pour se connecter
 - Penser au feedback
+
+Méthode de connexion créée, à tester (connexion par la télécommande?)
