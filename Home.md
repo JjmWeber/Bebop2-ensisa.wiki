@@ -42,3 +42,8 @@ Mise à jour du PowerPoint
 - Première étape : Parvenir à se connecter au drone via l'application Android
 
 Projet Android créé, màj sur GitHub
+
+# 21/10/2016 Réunion n°6
+
+- Passer par la télécommande pour se connecter
+- Penser au feedback
