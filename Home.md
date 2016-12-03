@@ -49,3 +49,32 @@ Projet Android créé, màj sur GitHub
 - Penser au feedback
 
 Méthode de connexion créée, à tester (connexion par la télécommande?)
+
+# 03/12/2016 Compte rendu de séance
+
+Les principales fonctions ont été implémentées, à savoir:
+
+- Connexion à un device
+- Gestion du téléchargement des photos et vidéos
+- Décollage/Atterrissage
+- Contrôle multi-directionnel
+- Affichage de la batterie du ou des device(s)
+- Affichage de l'altitude du drone
+- Affichage de la vitesse du drone
+- Affichage de l'horizon artificiel
+- Fonction Home
+- Fonction Emergency
+- Fonctions de flips (front, back, left, right)
+- Enregistrement vidéo
+- Prise de photo
+
+Les IHM ont également été retravaillées et sont désormais bien plus propres.
+
+Il reste cependant quelques détails à regler :
+
+- Tester les contrôles via les joysticks
+- Prendre en compte les vitesses en Y et Z pour l'affichage de la vitesse du drone
+- Rendre l'horizon artificiel plus stable
+- Adapter les fonctions du mode pilotage par téléphone pour le mode pilotage par SkyController 2
+
+La prochaine étape sera de contrôler la rotation de la caméra sur Y, qui est pour le moment gérée par le drone qui la veut forcément horizontale.
