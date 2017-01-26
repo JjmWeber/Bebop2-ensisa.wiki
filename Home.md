@@ -70,7 +70,7 @@ Les principales fonctions ont été implémentées, à savoir:
 
 Les IHM ont également été retravaillées et sont désormais bien plus propres.
 
-Il reste cependant quelques détails à regler :
+Il reste cependant quelques détails à régler :
 
 - Tester les contrôles via les joysticks
 - Prendre en compte les vitesses en Y et Z pour l'affichage de la vitesse du drone
@@ -78,3 +78,19 @@ Il reste cependant quelques détails à regler :
 - Adapter les fonctions du mode pilotage par téléphone pour le mode pilotage par SkyController 2
 
 La prochaine étape sera de contrôler la rotation de la caméra sur Y, qui est pour le moment gérée par le drone qui la veut forcément horizontale.
+
+# 26/01/2017 Compte rendu de séance
+
+Fonctionnalités ajoutées et détails réglés depuis le dernier compte rendu :
+
+- Gestion des paramètres
+- Gestion des joysticks
+- Fonction panorama
+- Fonction Emergency plus sûre
+- Horizon artificiel adouci
+- Joysticks mieux gérés
+- Affichage de la vitesse corrigé
+
+Le contrôle de la caméra a été abandonné car le SDK de Parrot ne le permet pas (pour le moment).
+
+Il reste donc à voir pour la gestion du GPS.
